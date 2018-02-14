@@ -1,1 +1,1 @@
-* [[Pagina iniziale|Home]]
+* [[Structure|Home]]
