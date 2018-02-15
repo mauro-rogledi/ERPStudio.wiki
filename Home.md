@@ -6,11 +6,11 @@ Erp Studio.net is principally composed by three parts
 
 ## Erp Manager
 ErpManager.exe contains all the masks displayed in the main application such as Registration Form, User Form, Current Date Module.
-It 
+
 
 ## Erp Framework
 ErpFramework.dll is the heart of the framework. It contains all functionality necessary to develop the our ERP solution.
 
 ## MetroFramework Extender
-All controls in ErpFramework use the MetroFramework.
+All controls in ErpFramework use the MetroFramework.<BR>
 MetroFramewor.extender.dll adds and extends the controls in Metroframework to fit the needs of a ERP solution
