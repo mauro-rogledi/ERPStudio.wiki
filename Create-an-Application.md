@@ -20,6 +20,6 @@ With the `ApplicationModules.config` file we can inform the framework with wich 
 This file will be placed in the folder that contains the `ERPManager.exe` file
 
 ***
-[](#foldersolution)
-#### The folder of solution
+[](#foldermodule)
+####the folder of module
 ![Master structure](http://i65.tinypic.com/vy8e2b.jpg)
