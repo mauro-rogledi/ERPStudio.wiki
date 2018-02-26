@@ -1,7 +1,7 @@
 ## Structure
 Erp Studio.net is principally composed by three parts
 * [Erp Manager](erp-manager)
-* Erp Framework
+* [Erp Framework](erp-framework)
 * MetroFramework Extender
 
 ### Erp Manager
