@@ -17,4 +17,4 @@ With the `ApplicationModules.config` file we can inform the framework with wich 
 ```
 
 
-This file will be placed in the folder that contains the ERPManager.exe file
+This file will be placed in the folder that contains the `ERPManager.exe` file
