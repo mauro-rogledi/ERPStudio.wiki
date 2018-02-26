@@ -5,4 +5,4 @@ In this section we will to learn how create a complete ERP application with
 
 ***
 [](#configurationfile)
-[The configuration file]
+#### The configuration file
