@@ -2,4 +2,4 @@
 * [[Structure|Home]]
   * [[Erp Manager|Erp Manager]]
   * [[Erp Framework|Erp Framework]]
-* [Create an application](Create a Application)
+* [[Create an application|Create an application]]
