@@ -22,3 +22,4 @@ This file will be placed in the folder that contains the `ERPManager.exe` file
 ***
 [](#foldersolution)
 #### The folder of solution
+![Master structure](http://i65.tinypic.com/vy8e2b.jpg)
