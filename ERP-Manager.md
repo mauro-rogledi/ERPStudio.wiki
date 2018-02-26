@@ -4,3 +4,4 @@ If this folder exists, ERP Manager reads the type of server we are using and con
 <br>
 At this time ERP Manager show the Login Form.<br>
 By default in our new database we have a user called '_Administrator_' with '_a_' as password.
+After the first login the Framework ask to change the password.
