@@ -14,10 +14,12 @@ With the `ApplicationModules.config` file we can inform the framework with wich 
   <module name="ERPCustomer" namespace="ERPCustomer" code="ERPC"></module>
 </modules>
 ```
-
-
 This file will be placed in the folder that contains the `ERPManager.exe` file
 
 ***
 #### The module folder
+Each module has its own folder with different subfolders as shown.
+
 ![Master structure](http://i65.tinypic.com/vy8e2b.jpg)
+
+
