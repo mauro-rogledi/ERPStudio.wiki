@@ -45,7 +45,6 @@ internal class RegisterModule : ERPFramework.Data.RegisterModule
     protected override bool CreateDBTables()
     {
         AddTable<CustomerTable>();
-
         return true;
     }
 
@@ -53,16 +52,13 @@ internal class RegisterModule : ERPFramework.Data.RegisterModule
     {
         if (dbVersion < 2)
         {
-            SqlCreateTable alterMaster = new SqlCreateTable(SqlABConnection);
-
             if (!SearchColumn(CustomerTable.Email))
             {
-                alterMaster.AlterTable(CustomerTable.Name);
-                alterMaster.AddColumn(CustomerTable.Email);
-                alterMaster.Alter();
+                SqlCreateTable.AlterTable<CustomerTable>();
+                SqlCreateTable.AddColumn(CustomerTable.Email);
+                SqlCreateTable.Alter();
             }
         }
-
         return true;
     }
 }
