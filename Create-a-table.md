@@ -26,3 +26,6 @@ public class CustomerTable : Table
     }
 }
 ```
+With this code we have defined a new table `CustomerTable`, with 8 [[Columns|Class Column]].  
+With the PrimaryKey method we have defined the primary key of our table.  
+The VisibleInRadar method is required for all the main tables of a documentForm.  
