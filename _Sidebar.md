@@ -3,6 +3,7 @@
   * [[Erp Manager|Erp Manager]]
   * [[Erp Framework|Erp Framework]]
     * [[Class Column|Class Column]]
+    * [[Class GlobalInfo|Class GlobalInfo]]
 * [[Create an application|Create an application]]
   * [[The configuration file|Create-an-Application#the-configuration-file]]
   * [[The module folder|Create-an-Application#the-folder-of-module]]
