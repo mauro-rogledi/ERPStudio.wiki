@@ -67,4 +67,24 @@ internal class RegisterModule : ERPFramework.Data.RegisterModule
     }
 }
 ```
+With this file we are going to assign the characteristics of this module.  
 
+* **Application**  
+  It's the identify code of our application
+* **Module**  
+  It's the identify code of our module
+* **CurrentVersion**  
+  Is the database version ( to manage the upgrade )
+* **DllVersion**  
+  Return the dll version
+* **RegisterCountersAndCodes**  
+  Allows you to register the Counters and the speaking codes
+* **Addon** 
+  Allows you to attach an Addon to a document or batch of another module
+* **RegisterPreferences**  
+  Allow you to add a preference panel for this module
+* **CreateDBTables**  
+  With method `AddTable<mytable>()` we add the module tables to the framework.  
+  At first connectio,n if the table not exists, the framework will create the missing table
+* **UpdateDBTables**
+  Here you can put the code to upgrade the database as add column, update values.
