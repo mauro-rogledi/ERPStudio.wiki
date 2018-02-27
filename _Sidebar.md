@@ -7,3 +7,4 @@
   * [[The configuration file|Create-an-Application#the-configuration-file]]
   * [[The module folder|Create-an-Application#the-folder-of-module]]
   * [[Create a table|Create a table]]
+  * [[The RegisterModule file|The Register Module file]]
