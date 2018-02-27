@@ -84,7 +84,8 @@ With this file we are going to assign the characteristics of this module.
 * **RegisterPreferences**  
   Allow you to add a preference panel for this module
 * **CreateDBTables**  
-  With method `AddTable<mytable>()` we add the module tables to the framework.  
-  At first connectio,n if the table not exists, the framework will create the missing table
+  With method `AddTable<mytable>([bool toExport = true])` we add the module tables to the framework.  
+  At first connectio,n if the table not exists, the framework will create the missing table.  
+  If the table is a temporary table, you can set the parameter to false. This way, when you export your database to xml, this table will not be exported.
 * **UpdateDBTables**
   Here you can put the code to upgrade the database as add column, update values.
