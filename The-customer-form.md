@@ -1,17 +1,26 @@
-<td colspan="2">Three</td>
-|---|---|
-|ccc|ddd|
+We create a new form through visual studio.
 
-|Properties|Type|Accessor|Description|
-|----|-------------| -------------|-|
+```c#
+public partial class customerForm : Form
+{
+    public customerForm()
+    {
+        InitializeComponent();
+    }
+}
+```
+![customerForm](http://i65.tinypic.com/jb1niv.jpg)
 
-<table>
-  <tr>
-<td colspan="2" align="center">Three</td>
 
-  </tr>
-  <tr>
-    <td>One</td>
-    <td>Two</td>    
-  </tr>
-</table>
+We change the derivation from form to DocumentForm
+```c#
+public partial class customerForm : ERPFramework.Forms.DocumentForm
+{
+    public customerForm()
+    {
+        InitializeComponent();
+    }
+}
+```
+![customerDocumentForm](http://i64.tinypic.com/jzwfb5.jpg)
+
