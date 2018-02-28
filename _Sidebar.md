@@ -6,6 +6,7 @@
     * [[Class GlobalInfo|Class GlobalInfo]]
 * [[Create an application|Create an application]]
   * [[The configuration file|the configuration file]]
+  * [[The project structure|The project structure]]
   * [[The module folder|Create-an-Application#the-folder-of-module]]
     * [[The DBTables file|The DBTables file]]
     * [[The RegisterModule file|The Register Module file]]
