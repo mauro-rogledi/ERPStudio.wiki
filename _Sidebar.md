@@ -11,5 +11,5 @@
     * [[The DBTables file|The DBTables file]]
     * [[The RegisterModule file|The Register Module file]]
     * [[The DBManager file|The DBManager  file]]
-  * [[The form folder|The form folder]]
+  * The form folder
     * [[The customerForm|The customer form]]
