@@ -12,4 +12,4 @@
     * [[RegisterModule file|The Register Module file]]
     * [[DBManager file|The DBManager  file]]
   * The form folder
-    * [[The customerForm|The customer form]]
+    * [[CustomerForm|The customer form]]
