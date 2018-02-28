@@ -1,9 +1,3 @@
-In this section we will to learn how create a complete ERP application with
-* Customer master
-* Item master
-* Sale Order
-
-***
 #### The configuration file
 Erp Studio.net Framework can manage applications divided into different libraries (.dll).
 With the `ApplicationModules.config` file we can inform the framework with wich modules our application is made.
