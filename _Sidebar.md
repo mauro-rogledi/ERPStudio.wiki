@@ -5,11 +5,11 @@
     * [[Class Column|Class Column]]
     * [[Class GlobalInfo|Class GlobalInfo]]
 * [[Create an application|Create an application]]
-  * [[The configuration file|the configuration file]]
-  * [[The project structure|The project structure]]
+  * [[Configuration file|the configuration file]]
+  * [[Project structure|The project structure]]
   * The module folder
-    * [[The DBTables file|The DBTables file]]
-    * [[The RegisterModule file|The Register Module file]]
-    * [[The DBManager file|The DBManager  file]]
+    * [[DBTables file|The DBTables file]]
+    * [[RegisterModule file|The Register Module file]]
+    * [[DBManager file|The DBManager  file]]
   * The form folder
     * [[The customerForm|The customer form]]
