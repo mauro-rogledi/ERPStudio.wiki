@@ -9,3 +9,4 @@
   * [[The module folder|Create-an-Application#the-folder-of-module]]
   * [[Create a table|Create a table]]
   * [[The RegisterModule file|The Register Module file]]
+  * [[The DBManager file|The DBManager  file]]
