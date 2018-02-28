@@ -40,7 +40,7 @@ The result of this method will be
 
   ```sql
   select * from APP_Customer 
-  where [ID]=@p1
+  where [ID]  = @p1
   ```
 * **CreateMasterParam**  
   With this method we declare a list of all parameters used in our query  
