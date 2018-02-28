@@ -1,5 +1,3 @@
-***
-#### The module folder
 Each module has its own folder with different subfolders as shown.
 
 ![Master structure](http://i65.tinypic.com/vy8e2b.jpg)
