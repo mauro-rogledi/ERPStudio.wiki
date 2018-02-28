@@ -7,11 +7,6 @@ internal class DBManagerCustomer : DBManager
         : base(name, document)
     { }
 
-    protected override void dAdapter_MasterRowUpdating(object sender, SqlABRowUpdatingEventArgs e)
-    {
-        base.dAdapter_MasterRowUpdating(sender, e);
-    }
-
     protected override string CreateMasterQuery(ref List<SqlABParameter> dParam)
     {
         var qB = new QueryBuilder();
@@ -36,3 +31,21 @@ internal class DBManagerCustomer : DBManager
     }
 }
 ```
+
+Let's analyze the main methods of this class
+
+* **CreateMasterQuery**  
+  Using the [[QueryBuilder|Query Builder Class]] class we create a query that selects a single record in a unique way (in this case through its primary key).  
+The result of this method will be
+
+  ```sql
+  select * from APP_Customer 
+  where [ID]=@p1
+  ```
+* **CreateMasterParam**  
+  With this method we declare a list of all parameters used in our query  
+  In this case un int parameter for ID
+
+* **SetParameters**  
+  In this method we will go to assign a value to the various parameters  
+  *In the next version the value assignment will be by name*
