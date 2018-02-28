@@ -66,9 +66,12 @@ internal class RegisterModule : ERPFramework.Data.RegisterModule
 With this file we are going to assign the characteristics of this module.  
 
 * **Application**  
-  It's the identify code of our application
+  It's the identify code of our application  
+<font size="6">This is some text!</font>
+<font size="6">**ERPA** in this case means *ERPA*pplication</font>
 * **Module**  
-  It's the identify code of our module
+  It's the identify code of our module  
+  In this case **ERPC** means **ERPC**ustomer module
 * **CurrentVersion**  
   Is the database version ( to manage the upgrade )
 * **DllVersion**  
