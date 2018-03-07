@@ -12,4 +12,5 @@
     * [[RegisterModule file|The Register Module file]]
     * [[DBManager file|The DBManager  file]]
   * The form folder
+    * [[Prerequisites|Prerequisites for Solution]]
     * [[CustomerForm|The customer form]]
