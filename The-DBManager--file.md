@@ -44,7 +44,7 @@ The result of this method will be
   ```
 * **CreateMasterParam**  
   With this method we declare a list of all parameters used in our query  
-  In this case un int parameter for ID
+  In this case a int parameter for ID
 
 * **SetParameters**  
   In this method we will go to assign a value to the various parameters  
