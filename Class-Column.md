@@ -1,4 +1,4 @@
-# public class Column<T,F> : IColumn
+# public class Column<F> : IColumn
 
 |Properties|Type|Accessor|Description|
 |----|-------------| -------------|-|
